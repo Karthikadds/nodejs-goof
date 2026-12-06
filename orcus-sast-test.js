@@ -2,8 +2,8 @@
 function issueSession(req, res) {
   const token = createSessionToken(req.user);
   res.cookie("session", token, {
-    httpOnly: false,
-    secure: false,
+    httpOnly: true,
+    secure: true,
   });
 }
 module.exports = { issueSession };
